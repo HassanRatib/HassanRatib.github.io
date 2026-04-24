@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Coursework Tracker - Coursework</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="page-container">
+            <div class="nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="coursework.html" class="nav-link">Coursework</a>
+            </div>
+
+            <div class="container">
+                <h1>Coursework</h1>
+
+                <label>Title:</label>
+                <input id="coursework-title" class="input" type="text" placeholder="Enter coursework title">
+
+                <label>Course:</label>
+                <select id="coursework-course" class="input">
+                    <option value="">Select a course</option>
+                </select>
+
+                <label>Type:</label>
+                <select id="coursework-type" class="input">
+                    <option value="">Select type</option>
+                    <option value="Homework">Homework</option>
+                    <option value="Quiz">Quiz</option>
+                    <option value="Exam">Exam</option>
+                    <option value="Project">Project</option>
+                </select>
+
+                <label>Due Date:</label>
+                <input id="coursework-due-date" class="input" type="date">
+
+                <label>Status:</label>
+                <select id="coursework-status" class="input">
+                    <option value="Not started">Not started</option>
+                    <option value="In progress">In progress</option>
+                    <option value="Submitted">Submitted</option>
+                </select>
+
+                <label>Estimated Hours:</label>
+                <input id="coursework-hours" class="input" type="number" min="0" step="0.5" placeholder="Enter estimated hours">
+
+                <button id="add-coursework-btn" class="btn">Add Coursework</button>
+
+                <p id="coursework-message" class="message-text"></p>
+
+                <div class="section">
+                    <h2>All Coursework</h2>
+                    <div id="coursework-list" class="list-area"></div>
+                </div>
+            </div>
+        </div>
+
+        <script src="common.js"></script>
+        <script src="coursework.js"></script>
+    </body>
+</html>

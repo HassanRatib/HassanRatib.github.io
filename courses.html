@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Coursework Tracker - Courses</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="page-container">
+            <div class="nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="coursework.html" class="nav-link">Coursework</a>
+            </div>
+
+            <div class="container">
+                <h1>Courses</h1>
+
+                <label>Course Name:</label>
+                <input id="course-name" class="input" type="text" placeholder="Enter course name">
+
+                <label>Meeting Days:</label>
+                <input id="course-days" class="input" type="text" placeholder="Example: Mon/Wed">
+
+                <label>Meeting Time:</label>
+                <input id="course-time" class="input" type="text" placeholder="Example: 10:30 AM - 11:45 AM">
+
+                <button id="add-course-btn" class="btn">Add Course</button>
+
+                <p id="course-message" class="message-text"></p>
+
+                <div class="section">
+                    <h2>My Courses</h2>
+                    <div id="courses-list" class="list-area"></div>
+                </div>
+            </div>
+        </div>
+
+        <script src="common.js"></script>
+        <script src="courses.js"></script>
+    </body>
+</html>
