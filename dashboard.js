@@ -1,5 +1,6 @@
 function renderDashboard() {
     let nextUpEl = document.getElementById('next-up');
+    let weeklyWorkloadEl = document.getElementById('weekly-workload');
     let overdueListEl = document.getElementById('overdue-list');
     let dueSoonListEl = document.getElementById('due-soon-list');
 
@@ -15,6 +16,7 @@ function renderDashboard() {
     let overdueItems = [];
     let dueSoonItems = [];
     let upcomingItems = [];
+    let totalWeeklyHours = 0;
 
     for (let i = 0; i < courseworkItems.length; i++) {
         let item = courseworkItems[i];
@@ -27,6 +29,11 @@ function renderDashboard() {
 
             if (dueDate >= todayDate && dueDate <= sevenDaysLater) {
                 dueSoonItems.push(item);
+
+                let hours = parseFloat(item.hours);
+                if (!isNaN(hours)) {
+                    totalWeeklyHours += hours;
+                }
             }
 
             if (dueDate >= todayDate) {
@@ -41,6 +48,8 @@ function renderDashboard() {
     } else {
         nextUpEl.innerText = 'No upcoming coursework yet.';
     }
+
+    weeklyWorkloadEl.innerText = 'Total estimated hours due within 7 days: ' + totalWeeklyHours;
 
     overdueListEl.innerHTML = '';
     if (overdueItems.length === 0) {
@@ -73,6 +82,7 @@ function renderDashboard() {
                 <p><strong>Course:</strong> ${item.course}</p>
                 <p><strong>Due Date:</strong> ${formatDate(item.dueDate)}</p>
                 <p><strong>Status:</strong> ${item.status}</p>
+                <p><strong>Estimated Hours:</strong> ${item.hours === '' ? 'Not provided' : item.hours}</p>
             `;
             dueSoonListEl.appendChild(card);
         }

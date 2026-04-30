@@ -124,3 +124,45 @@ body {
 .empty-text {
     font-size: 18px;
 }
+
+.help-text {
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 10px;
+    border-radius: 6px;
+    margin: 10px 0 15px 0;
+}
+
+.action-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-top: 8px;
+    margin-right: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.6);
+}
+
+.edit-btn {
+    background: lightyellow;
+}
+
+.edit-btn:hover {
+    background: lightblue;
+    transition: all 200ms ease;
+}
+
+.delete-btn {
+    background: lightcoral;
+}
+
+.delete-btn:hover {
+    background: lightpink;
+    transition: all 200ms ease;
+}
+
+.submitted-card {
+    opacity: 0.8;
+    border: 2px solid rgba(0, 100, 0, 0.35);
+}
