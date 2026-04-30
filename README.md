@@ -1,13 +1,12 @@
 Coursework Tracker Website
 
-This project is a small website that helps students organize courses and coursework in one place. Users can add courses, 
-add coursework linked to those courses, and check a dashboard that shows overdue work, work due within 7 days, and the next upcoming deadline.
+This project is a small website that helps students organize courses and coursework in one place. Users can add courses, add coursework linked to those courses, update coursework status, and check a dashboard that shows overdue work, work due within 7 days, the next upcoming deadline and weekly workload summary.
 
 Files included
 
 1. index.html = Dashboard page
-2. courses.html = page for adding and viewing courses
-3. coursework.html = page for adding and viewing coursework
+2. courses.html = page for adding, viewing, editing and deleting courses
+3. coursework.html = page for adding, viewing, editing and deleting coursework
 4. style.css = styling for all pages
 5. common.js = shared functions
 6. dashboard.js = Dashboard page logic
